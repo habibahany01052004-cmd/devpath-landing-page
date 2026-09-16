@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPath — Turn Your Skills Into Proof</title>
+  
+  <!-- الخطوط والأيقونات الخارجية الحديثة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- ربط ملف التنسيق -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. الشريط العلوي (Navbar) -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <!-- اللوجو الاحترافي -->
+      <a href="#" class="logo">
+        <div class="logo-badge">
+          <i class="fa-solid fa-code-branch"></i>
+        </div>
+        <span>DevPath<span class="dot">.ai</span></span>
+      </a>
+
+      <!-- زر القائمة للشاشات الصغيرة (Hamburger Menu) -->
+      <button id="hamburger-btn" class="hamburger-btn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- روابط التنقل بين الأقسام -->
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#comparison">CV vs Proof</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+         <!-- أزرار التفاعل (زر الوضع الداكن وزر العمل الرئيسي) -->
+      <div class="nav-actions">
+        <button id="dark-mode-toggle" class="btn btn-outline dark-btn">
+          <i class="fa-solid fa-moon"></i> Dark
+        </button>
+        <a href="#hero-cta" class="btn btn-primary">Get Started</a>
+      </div>
+
+   
+    </div>
+
+    
+  </nav>
+
+  <!-- 2. الواجهة الرئيسية (Hero Section) -->
+  <header class="hero">
+    <div class="container hero-container">
+      <!-- الجانب الأيسر: النصوص والأزرار والعدادات -->
+      <div class="hero-content">
+        <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> AI-Powered Skill Verification</span>
+        <h1>Don't just claim your skills. <span class="gradient-text">Prove them.</span></h1>
+        <p class="hero-subtitle">
+          An AI engineering coach that analyzes your skill gaps, assigns real-world projects, and turns your code into verified hire-readiness evidence.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pricing" id="hero-cta" class="btn btn-primary btn-lg">
+            Build My Engineering Path <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-circle-play"></i> See How It Works
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3 class="counter">25,000+</h3>
+            <p>CS Students</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter">8,500+</h3>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter">98%</h3>
+            <p>Hire Readiness</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- الجانب الأيمن: كارت الـ Dashboard التفاعلي -->
+      <div class="hero-dashboard-wrap">
+        <div class="dashboard-card">
+          
+          <!-- معلومات الطالب والصورة الشخصية -->
+          <div class="dash-user">
+            <div class="user-avatar-img">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80" alt="Student Profile">
+            </div>
+            <div class="user-meta">
+              <h4>Software Engineering Student</h4>
+              <p>Target: <span class="target-text">Backend Developer</span></p>
+            </div>
+            <span class="readiness-tag">78% Ready</span>
+          </div>
+
+          <!-- قائمة مهارات الـ Skill DNA -->
+          <div class="skills-dna-list">
+            <div class="dna-item">
+              <div class="dna-header">
+                <span>Java & Core OOP</span>
+                <span class="badge-proven"><i class="fa-solid fa-check"></i> 85% Proven</span>
+              </div>
+              <div class="bar-bg"><div class="bar-fill cyan" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="dna-item">
+              <div class="dna-header">
+                <span>SQL Databases</span>
+                <span class="badge-proven"><i class="fa-solid fa-check"></i> 70% Proven</span>
+              </div>
+              <div class="bar-bg"><div class="bar-fill cyan" style="width: 70%;"></div></div>
+            </div>
+
+            <div class="dna-item">
+              <div class="dna-header">
+                <span>REST APIs & Spring Boot</span>
+                <span class="badge-gap"><i class="fa-solid fa-triangle-exclamation"></i> 40% Gap</span>
+              </div>
+              <div class="bar-bg"><div class="bar-fill amber" style="width: 40%;"></div></div>
+            </div>
+          </div>
+
+          <!-- المهمة الموصى بها من الـ AI -->
+          <div class="ai-mission-box">
+            <i class="fa-solid fa-bullseye mission-icon"></i>
+            <div>
+              <small class="mission-title">AI Recommended Mission</small>
+              <h5 class="mission-name">Build Course Management API</h5>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 3. قسم المقارنة (CV vs Proof) -->
+  <section id="comparison" class="section comparison-section">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-badge">The Paradigm Shift</span>
+        <h2>From <span class="highlight-red">"I know it"</span> to <span class="gradient-text">"I built it"</span></h2>
+        <p>Traditional resumes list claimed keywords. DevPath presents verified engineering proof.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <!-- الـ CV التقليدي -->
+        <div class="comp-card old-way">
+          <div class="comp-header">
+            <i class="fa-solid fa-file-pdf"></i>
+            <h3>Traditional Student CV</h3>
+            <span class="tag-old">Unverified Claims</span>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fa-solid fa-xmark"></i> Java (Basic knowledge)</li>
+            <li><i class="fa-solid fa-xmark"></i> SQL Databases</li>
+            <li><i class="fa-solid fa-xmark"></i> Git & GitHub</li>
+            <li><i class="fa-solid fa-xmark"></i> Hard to prove actual coding ability</li>
+          </ul>
+        </div>
+
+        <!-- علامة VS -->
+        <div class="comp-vs">VS</div>
+
+        <!-- ملف DevPath -->
+        <div class="comp-card new-way">
+          <div class="comp-header">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>DevPath Evidence Profile</h3>
+            <span class="tag-new">Verified Proof</span>
+          </div>
+          <ul class="comp-list">
+            <li><i class="fa-solid fa-check"></i> <strong>Java:</strong> 4 Projects (85% Proven)</li>
+            <li><i class="fa-solid fa-check"></i> <strong>SQL:</strong> 2 Production Schemas</li>
+            <li><i class="fa-solid fa-check"></i> <strong>Git:</strong> 140+ Commits, Clean Branching</li>
+            <li><i class="fa-solid fa-check"></i> Live AI Code Quality Health Reports</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. قسم البنر البصري (Visual Showcase / Features) -->
+  <section id="features" class="section visual-showcase-section">
+    <div class="container">
+      <div class="showcase-card">
+        <div class="showcase-text">
+          <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Real Coding Evidence</span>
+          <h2>Built for Students Who Want to <span class="gradient-text">Stand Out</span></h2>
+          <p>Stop sending flat PDFs. Show recruiters live execution proof, Git history, and clean code scorecards.</p>
+        </div>
+        <div class="showcase-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&auto=format&fit=crop&q=80" alt="Tech Workspace" class="showcase-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. قسم مراحل الرحلة (Timeline / How It Works) -->
+  <section id="how-it-works" class="section timeline-section">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-badge">Step-by-Step Architecture</span>
+        <h2>Your Journey from <span class="gradient-text">Student to Software Engineer</span></h2>
+        <p>Our 6-step AI workflow replaces vague resumes with verifiable code evidence.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-box">
+          <span class="step-num">01</span>
+          <h3>Assess Skill DNA</h3>
+          <p>The AI analyzes your current coursework, languages, and technical background.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="step-num">02</span>
+          <h3>Discover Gaps</h3>
+          <p>Identify missing industry skills like Testing, REST APIs, and System Design.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="step-num">03</span>
+          <h3>Build Missions</h3>
+          <p>Receive tailor-made real-world projects designed to bridge your skill gaps.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="step-num">04</span>
+          <h3>AI Code Review</h3>
+          <p>Get automated feedback on Code Quality, Architecture, Git, and Testing.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="step-num">05</span>
+          <h3>Prove Mastery</h3>
+          <p>Convert completed projects into verified "Skill Proof" badges on your profile.</p>
+        </div>
+
+        <div class="timeline-box">
+          <span class="step-num">06</span>
+          <h3>Launch Career</h3>
+          <p>Share a dynamic profile with recruiters showing code proof instead of standard CVs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. قسم الباقات (Pricing Section) -->
+  <section id="pricing" class="section pricing-section">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-badge">Fair & Flexible</span>
+        <h2>Plans Built for <span class="gradient-text">Students & Universities</span></h2>
+        <p>Start for free during your studies, upgrade when you start applying for jobs.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- الخطة المجانية -->
+        <div class="pricing-card">
+          <h3>Student Free</h3>
+          <div class="price">$0 <span>/ forever</span></div>
+          <p>Essential skill gap discovery for beginners.</p>
+          <ul class="p-features">
+            <li><i class="fa-solid fa-check"></i> Skill DNA Gap Assessment</li>
+            <li><i class="fa-solid fa-check"></i> 1 Guided Project Mission</li>
+            <li><i class="fa-solid fa-check"></i> Basic Public Developer Profile</li>
+          </ul>
+          <a href="#" class="btn btn-outline">Start Free</a>
+        </div>
+
+        <!-- الخطة الاحترافية (مميزة) -->
+        <div class="pricing-card popular">
+          <span class="popular-ribbon">Most Popular</span>
+          <h3>Pro Engineer</h3>
+          <div class="price">$12 <span>/ month</span></div>
+          <p>For students serious about landing top jobs.</p>
+          <ul class="p-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited Skill DNA Analysis</li>
+            <li><i class="fa-solid fa-check"></i> Deep AI Code Quality Reviews</li>
+            <li><i class="fa-solid fa-check"></i> Verified Proof Profile Share Link</li>
+          </ul>
+          <a href="#" class="btn btn-primary">Get Pro Access</a>
+        </div>
+
+        <!-- خطة الجامعة -->
+        <div class="pricing-card">
+          <h3>University / Cohort</h3>
+          <div class="price">Custom</div>
+          <p>For CS departments & coding bootcamps.</p>
+          <ul class="p-features">
+            <li><i class="fa-solid fa-check"></i> Student Management Dashboard</li>
+            <li><i class="fa-solid fa-check"></i> Cohort Curriculum Gap Analytics</li>
+            <li><i class="fa-solid fa-check"></i> Automated Capstone Project Grading</li>
+          </ul>
+          <a href="#" class="btn btn-outline">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. قسم الأسئلة الشائعة (FAQ Section) -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-badge">Got Questions?</span>
+        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h4>How does DevPath verify my coding skills?</h4>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>DevPath AI analyzes your GitHub repositories, code architecture, test coverage, and commit history to calculate an objective, data-backed skill score.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h4>How is DevPath different from a traditional resume or GitHub profile?</h4>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Traditional resumes only list keywords you claim to know. DevPath proves what you can actually build by generating interactive code health reports and verified project badges.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h4>Can I use DevPath alongside my university courses?</h4>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes! DevPath is designed to complement your CS degree by identifying industry skill gaps—like Unit Testing, REST APIs, and Docker—that university courses often skip.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h4>What happens when the AI detects a skill gap in my profile?</h4>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>The AI instantly generates a tailor-made project mission designed specifically to help you build, practice, and prove that missing capability.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h4>Can I share my DevPath profile on LinkedIn or with hiring managers?</h4>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely. You get a unique public URL (e.g., devpath.ai/proof/your-id) featuring live verified badges, code quality graphs, and recruiter-ready proof of work.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. قسم الدعوة النهائية للتسجيل (Final Bottom CTA) -->
+  <section class="section final-cta-section">
+    <div class="container">
+      <div class="final-cta-card">
+        <span class="section-badge"><i class="fa-solid fa-rocket"></i> Launch Your Career</span>
+        <h2>Ready to turn your skills into <span class="gradient-text">verified proof?</span></h2>
+        <p>Join thousands of CS students building real-world projects and landing software engineering roles.</p>
+        
+        <div class="hero-cta-group final-cta-group">
+          <a href="#pricing" class="btn btn-primary btn-lg">
+            Get Started For Free <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-circle-play"></i> Explore Demo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. تذييل الصفحة الشامل (Footer) -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-col brand-col">
+        <a href="#" class="logo footer-logo">
+          <div class="logo-badge">
+            <i class="fa-solid fa-code-branch"></i>
+          </div>
+          <span>DevPath<span class="dot">.ai</span></span>
+        </a>
+        <p class="footer-desc">DevPath helps CS students learn faster, bridge skill gaps, and prove their real-world coding ability with AI-powered evidence.</p>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h4>Contact Us</h4>
+        <p><i class="fa-solid fa-envelope"></i> support@devpath.ai</p>
+        <p><i class="fa-solid fa-phone"></i> +966 50 123 4567</p>
+      </div>
+
+      <div class="footer-col social-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 DevPath.ai — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ربط ملف التفاعل -->
+  <script src="script.js"></script>
+</body>
+</html>
